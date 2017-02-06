@@ -4,7 +4,10 @@
 
 
 ### Project Settings
-- 
+- [Cargo의 convention](http://doc.crates.io/guide.html#project-layout)을 따르는 것이 가장 바람직한 듯 하다.
+
+### Test
+`#[test]` 애트리뷰트를 작성함으로서 테스트 명세임을 명시할 수 있다. `cargo test` 시 `examples/` 와 `tests/` 를 빌드하게 된다. 
 
 ### IntelliJ-Rust
 - 우상단의 run button 옆의 셀렉트버튼을 누르면 'Edit Configurations...' 다이얼로그가 나오는데 거기서 돌릴 Cargo 커맨드를 지정할 수 있다.
