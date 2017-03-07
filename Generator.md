@@ -10,7 +10,7 @@ gen_ins = gen()
 list(gen_ins)
 ```
 
--js
+js
 ```js
 [...(function*(){
     let i = 0;
