@@ -2,6 +2,8 @@
 
 - [Binary Search Tree](https://en.wikipedia.org/wiki/Splay_tree)
 - [Splay Tree](https://en.wikipedia.org/wiki/Splay_tree)
+- [Suffix Tree](https://en.wikipedia.org/wiki/Suffix_tree)
+    - 검색을 위한 트리
 - [Treap](https://en.wikipedia.org/wiki/Treap)
 - [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree)
 - [Red-Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
