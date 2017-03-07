@@ -23,10 +23,12 @@ js
 
 ### Get next value of generator
 
+python
 ```python
 __builtins__.next(gen)
 ```
 
+js
 ```js
 genInstance().next()
 ```
