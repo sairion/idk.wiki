@@ -1,4 +1,4 @@
-- Materialize generator
+### Materialize generator
 
 python
 ```python
@@ -20,3 +20,16 @@ js
     }
 })()]
 ```
+
+### Get next value of generator
+
+```python
+__builtins__.next(gen)
+```
+
+```js
+genInstance().next()
+```
+
+
+
