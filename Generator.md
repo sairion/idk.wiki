@@ -25,12 +25,15 @@ js
 
 python
 ```python
-__builtins__.next(gen)
+__builtins__.next(gen_ins) # non-bound
+gen_ins.next() # non-bound
+gen_ins.send('value') # sending value to generator
 ```
 
 js
 ```js
 genInstance().next()
+genInstance().next('value') // with value provided
 ```
 
 
