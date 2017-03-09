@@ -1,0 +1,1 @@
+https://css-tricks.com/dangers-stopping-event-propagation/
