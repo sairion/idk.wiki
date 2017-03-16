@@ -1,0 +1,11 @@
+- epoch : 1970/01/01 00:00:00 UTC
+- GMT는 UTC인가? 
+    - "Greenwich Mean Time (GMT) is often interchanged or confused with Coordinated Universal Time (UTC). But GMT is a time zone and UTC is a time standard."
+    - 아님 (GMT는 시간대이며 일부 국가의 경우 서머타임도 적용된다)
+- [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+    - 다양한 포맷들을 정의하고 있음
+- Naive/Aware
+
+- 파이썬의 datetime에서 신경쓸 것들
+    - unix timestamp는 epoch를 빼서 timedelta의 seconds를 구해야함. Python 3에는 타임스탬프를 바로 반환하는 메서드가 존재함.
+- JS의 datetime에서 신경쓸 것들
