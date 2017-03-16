@@ -18,6 +18,7 @@
 - Threaded Binary Tree
     - http://yeop9657.blog.me/220830701320
     - Inorder traversal을 더 저렴한 비용으로 하기 위해 successor/predecessor의 포인터를 가지고 있는 트리...인듯?
+    - 특징은 왼쪽 자식이 자식이 없을 경우 predecessor로 오른쪽 자식이 자식이 없을 경우 successor로...?
 
 ### Binary Search Tree
 - operation의 복잡도: 대체로 height에 종속 즉 O(h) -> search, max, min, insert, delete
