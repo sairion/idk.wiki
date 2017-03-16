@@ -15,6 +15,9 @@
     - "All the descendants of a node have a common prefix of the string associated with that node, and the root is associated with the empty string. Values are not necessarily associated with every node. Rather, values tend only to be associated with leaves, and with some inner nodes that correspond to keys of interest."
 - Finger Tree
     - Purely functional DS
+- Threaded Binary Tree
+    - http://yeop9657.blog.me/220830701320
+    - Inorder traversal을 더 저렴한 비용으로 하기 위해 successor/predecessor의 포인터를 가지고 있는 트리...인듯?
 
 ### Binary Search Tree
 - operation의 복잡도: 대체로 height에 종속 즉 O(h) -> search, max, min, insert, delete
